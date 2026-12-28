@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/mrmeh/Desktop/Projects/AniCare/anicare-upgrade/src/app/loading.js"],"sourcesContent":["export default function Loading() {\n  return (\n    <div\n      role=\"status\"\n      aria-label=\"Loading\"\n      className=\"flex min-h-[60vh] items-center justify-center bg-slate-950 pt-24\"\n    >\n      <div className=\"h-12 w-12 animate-spin rounded-full border-4 border-white/10 border-t-indigo-400\" />\n    </div>\n  );\n}\n"],"names":["Loading","role","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QACCC,MAAK;QACL,cAAW;QACXC,WAAU;kBAEV,cAAA,8OAAC;YAAIA,WAAU;;;;;;;;;;;AAGrB"}}]
+}
